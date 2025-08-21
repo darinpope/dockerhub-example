@@ -23,9 +23,10 @@ pipeline {
       }
     }
   }
-  post {
+ post {
     always {
-      sh './jenkins/logout.sh'
+        node {
+            sh './jenkins/logout.sh'
+        }
     }
-  }
 }
